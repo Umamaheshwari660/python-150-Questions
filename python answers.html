@@ -1,0 +1,366 @@
+<!-- Python Basics -->
+
+1.What is Python?
+A high-level, interpreted programming language known for its simplicity and readability.
+
+2.What are the key features of Python?
+Easy to learn and read
+Interpreted language
+Dynamically typed
+Object-oriented
+Cross-platform
+
+
+3.What is the difference between Python 2 and Python 3?
+Python 3 is the current version with better Unicode support, print as function, and integer division.
+
+
+4.How is Python an interpreted language?
+Code is executed line by line, not compiled to machine code first.
+
+
+5.What are Python's key applications?
+Web development, data science, AI/ML, automation, scripting, scientific computing.
+
+
+6.What is PEP 8?
+Python's style guide for writing clean, readable code.
+
+
+<!-- Data Types & Variables -->
+ 7.What are Python's data types?
+int, float, str, bool, list, tuple, dict, set, None
+
+
+
+8.What is the difference between list and tuple?
+List is mutable (can change), tuple is immutable (cannot change).
+
+
+9.What is a dictionary in Python?
+Key-value pairs: {"name": "John", "age": 30}
+
+
+10.What is a set in Python?
+Unordered collection of unique elements: {1, 2, 3}
+
+
+11.How do you create a variable in Python?
+variable_name = value
+
+
+12.How to take user input in Python?
+name = input("Enter your name: ")
+
+13What is type casting?
+Converting one data type to another: int("5"), str(10)
+
+
+<!-- Functions -->
+
+14.What are Python's built-in functions?
+print(), len(), type(), str(), int(), input(), etc.
+
+
+15.What is the difference between 'is' and '=='?
+'is' checks identity (same object), '==' checks equality (same value).
+
+
+16What is a Python function?
+
+python
+def function_name(parameters):
+    return result
+
+
+17.What is the difference between return and print?
+return gives back a value, print displays output to screen.
+
+
+
+18**What are *args and kwargs?
+*args for multiple arguments, **kwargs for keyword arguments.
+
+
+19.What is a lambda function?
+Small anonymous function: lambda x: x*2
+
+20.What is recursion?
+Function that calls itself.
+
+
+<!-- Error Handling -->
+
+21.How do you handle exceptions in Python?
+
+python
+try:
+    # code
+except ExceptionType:
+    # handle error
+
+22.What is the use of the try-except block?
+To catch and handle exceptions gracefully.
+
+
+23.What is the purpose of finally block?
+Code that runs regardless of whether an exception occurred.
+
+
+<!-- Modules & Packages -->
+
+24.What is a module in Python?
+A Python file containing code.
+
+25.What is a package in Python?
+A directory containing multiple modules.
+
+26.How do you import modules?
+import module or from module import function
+
+27.What are Python's built-in modules?
+os, sys, math, datetime, json, etc.
+
+28.What is the use of 'with' statement?
+For resource management, automatically closes files.
+
+<!-- File Handling -->
+
+29.What is a Python comment?
+# This is a comment
+
+30.How do you write multi-line comments?
+Using triple quotes: """Comment here"""
+
+31.What are docstrings?
+Documentation strings for functions/classes.
+
+32.How to open and read a file in Python?
+
+python
+with open('file.txt', 'r') as file:
+    content = file.read()
+
+33.What is the difference between 'r' and 'rb' mode?
+'r' for text, 'rb' for binary files.
+
+35.How to write to a file?
+
+python
+with open('file.txt', 'w') as file:
+    file.write("Hello")
+
+
+<!-- Advanced Concepts -->
+
+36.What is a list comprehension?
+Concise way to create lists: [x*2 for x in range(5)]
+
+37.What is a generator?
+Function that yields values one at a time using yield.
+
+38.What is the difference between generator and iterator?
+Generators create iterators automatically.
+
+39.What are Python decorators?
+Functions that modify other functions.
+
+40.What is the purpose of pass statement?
+Placeholder for empty code blocks.
+
+41.What is None in Python?
+Represents absence of value.
+
+42.What is the difference between mutable and immutable types?
+Mutable can change (list, dict), immutable cannot (tuple, string, int).
+
+43.What is slicing?
+Getting parts of sequences: list[1:5]
+
+44.What is the use of 'del'?
+Delete variables or list items.
+
+
+<!-- OOP Concepts -->
+
+45.What are global and local variables?
+Global: declared outside functions, Local: inside functions.
+
+46.What is the use of 'global' keyword?
+To modify global variables inside functions.
+
+47.What is object-oriented programming in Python?
+Programming using objects and classes.
+
+48.What are classes and objects?
+Class is blueprint, object is instance of class.
+
+49.What is the init method?
+Constructor method that runs when object is created.
+
+50.What are instance and class variables?
+Instance: specific to object, Class: shared by all objects.
+
+51.What is inheritance in Python?
+Creating new class from existing class.
+
+52.uWhat are the types of inheritance?
+Single, Multiple, Multilevel, Hierarchical, Hybrid.
+
+53.What is polymorphism?
+Same method name but different implementations.
+
+54.What is encapsulation?
+Bundling data and methods together.
+
+55.What is method overloading?
+Same method with different parameters.
+
+56.What is method overriding?
+Subclass provides different implementation of parent's method.
+
+57.What is the difference between @staticmethod and @classmethod?
+Static: no self/cls, Class: takes cls parameter.
+
+
+<!-- Memory & Performance -->
+
+58.How is memory managed in Python?
+Automatic through reference counting and garbage collection.
+
+59.What is garbage collection?
+Automatic memory management.
+
+60.What are magic methods in Python?
+Special methods with double underscores: __init__, __str__
+
+61.What is the use of str method?
+Returns string representation of object.
+
+62.What is the difference between shallow copy and deep copy?
+Shallow: copies references, Deep: copies all nested objects.
+
+<!-- Data Structures -->
+
+63.What are Python's data structures?
+List, Tuple, Dictionary, Set
+
+64.How do you implement stacks using lists?
+Use append() and pop()
+
+65.How do you implement queues?
+Use collections.deque
+
+66.What is the difference between append() and extend()?
+Append adds one element, extend adds multiple.
+
+67.What are sets used for?
+Storing unique elements and set operations.
+
+68.How to find intersection and union in sets?
+set1 & set2, set1 | set2
+
+69.How to remove duplicates from a list?
+list(set(original_list))
+
+70.How to merge two dictionaries?
+dict1.update(dict2) or {**dict1, **dict2}
+
+<!-- Useful Functions -->
+
+71.What is the purpose of enumerate()?
+Get index and value in loops.
+
+72.What is zip() function?
+Combine multiple iterables.
+
+73.What is map(), filter(), reduce()?
+
+map(): apply function to all items
+
+filter(): filter items based on condition
+
+reduce(): apply function cumulatively
+
+
+<!-- Web & Data Science -->
+
+74.What are regular expressions in Python?
+Pattern matching in strings.
+
+75.What is the re module?
+Module for regular expressions.
+
+76.How do you create virtual environments?
+python -m venv myenv
+
+77.What is pip?
+Python package installer.
+
+78.What is Flask?
+Lightweight web framework.
+
+79.What is Django?
+Full-featured web framework.
+
+80.What are Python libraries for data science?
+NumPy, Pandas, Matplotlib, Scikit-learn
+
+81.What is NumPy?
+Library for numerical computing.
+
+82.What is Pandas?
+Library for data manipulation and analysis.
+
+83.What is Matplotlib?
+Library for data visualization.
+
+84.What is Scikit-learn?
+Library for machine learning.
+
+<!-- Advanced Topics -->
+
+
+85.What is the Global Interpreter Lock (GIL)?
+Allows only one thread to execute at a time.
+
+86.What is multiprocessing?
+Using multiple processes for parallel execution.
+
+87.What is the difference between thread and process?
+Threads share memory, processes have separate memory.
+
+88.How do you debug Python code?
+Using pdb or IDE debuggers.
+
+89.What is unit testing?
+Testing individual code units.
+
+90.What is pytest?
+Testing framework for Python.
+
+91.What is pickle?
+For object serialization.
+
+92.What is JSON handling in Python?
+Using json module.
+
+93.How to connect to a database in Python?
+Using libraries like sqlite3, mysql-connector
+
+<!-- Modern Python Features -->
+
+94.What are type hints?
+Specifying expected data types.
+
+95.What are dataclasses?
+Classes mainly for storing data.
+
+96.What is the walrus operator?
+ for assignment in expressions.
+
+97.How to use f-strings?
+f"Hello {name}"
+
+98.What are the latest features of Python 3.11?
+Better error messages and performance improvements.
